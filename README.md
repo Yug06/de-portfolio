@@ -12,3 +12,13 @@
 
 **Key operations:** dropna, fillna, withColumn, groupBy, 
                     partitionBy, parquet write/read
+                    
+## Update — Window Functions Added
+
+Added window function examples to the pipeline:
+- rank, dense_rank, row_number within each Region
+- lag, lead for previous/next sale comparison  
+- Running total of Sales within each Region
+- 3-row moving average within each Region
+
+**New file:** window_functions.py
